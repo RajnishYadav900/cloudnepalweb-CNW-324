@@ -1,0 +1,40 @@
+.box{
+    background-color: orangered;
+    height: 100px;
+    width: 500px;
+    margin-top: 10px;
+    font-size: 2rem;
+}
+.static{
+    background-color: blueviolet;
+    /* position: static; */
+    top: 200px;
+    left: 300px;
+}
+
+.relative{
+    background-color: black;
+    color: azure;
+    /* position: relative; */
+    top: 200px;
+    left: 200px;
+}
+
+.absolute{
+    background-color: brown;
+    position: absolute;
+    top: 200px;
+    left: 200px;
+    z-index: 1;
+}
+.Sticky{
+    background-color: cyan;
+    /* position: sticky; */
+    left: 200px;
+    top: 0px;
+}
+.fixed{
+    position: fixed;
+    top: 170px;
+    left: 300px;
+}

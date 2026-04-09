@@ -1,0 +1,30 @@
+#header{
+    text-align: center;
+    text-decoration: underline overline;
+    /* text-decoration-style: wavy;
+    text-decoration-color: brown; */
+    text-decoration-thickness: 2px;
+    /* text-decoration: underline solid rgb(182, 21, 21); */
+
+}
+p{
+    text-transform: capitalize;
+    text-align: justify;
+    /* text-transform: uppercase; */
+}
+button
+{
+    height: 100px;
+    width: 100px;
+}
+button:hover{
+    background-color:green;
+    color: white;
+    border: 1px;
+    border-style: solid;
+    border-color: orange;
+    border-radius: 50%;
+}
+*{
+    background-color: blanchedalmond;
+}

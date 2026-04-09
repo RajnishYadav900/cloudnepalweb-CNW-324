@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    background-color: blueviolet;
+}
+.parent{
+    font-size: 20px;
+    height: 600px;
+    width: 600px;
+    background-color: red;
+}
+.child{
+    font-size: 2em;
+    height: 50%;
+    width: 100%;
+    background-color: yellow;
+}

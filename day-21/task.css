@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.slides{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+.slides img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    
+}
+.next, .prev{
+    position: absolute;
+    top: 50%;
+}
+.next{
+    right: 20px;
+}
+.prev{
+    left: 20px;
+}
+.next:hover, .prev:hover{
+    background-color: white;
+    /* padding: 10px; */
+    border-radius: 5px;
+    color: black;
+    opacity: 0.4;
+    cursor: pointer;
+}
+
+.dotcontainer{
+    position: absolute;
+    width: 100%;
+    bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.dotcontainer .dot{
+    height: 15px;
+    width: 15px;
+    border-radius: 15px;
+    border: 1.5px solid black;
+}
+.dotcontainer .active{
+    background-color: red;
+}
+
+@keyframes next1{
+    from {
+        left: 0;
+    }
+    to{
+        left: -100%;
+    }
+}
+@keyframes next2{
+    from{
+        left: 100%;
+    }
+    to{
+        left: 0;
+    }
+}
+
+@keyframes prev1{
+    from{
+        left: 0;
+    }
+    to{
+        left: 100%;
+    }
+}
+@keyframes prev2{
+    from{
+        left:-100%;
+    }
+    to{
+        left: 0;
+    }
+}
+
+.next{
+    position: absolute;
+    transform: translateY(-50%);
+}
+.prev{
+    position: absolute;
+    transform: translateY(-50%);
+}
+
+
+

@@ -1,0 +1,104 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Aerial, sans-serif;
+}
+body{
+    height: 100vh;
+    background: rgb(36, 36, 207);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    gap: 40px;
+}
+.box{
+    background-color: #fff;
+    padding: 25px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+h2{
+    margin-bottom: 20px;
+}
+.input-box{
+    position: relative;
+    margin-bottom: 15px;
+    text-align:left;
+}
+.input-box input{
+    width: 100%;
+    padding: 10px;
+    border: 1px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.forgot{
+    font-size: 12px;
+    justify-content: center;
+    /* text-align: right; */
+    margin-bottom: 15px;
+    color: #555;
+    cursor: pointer;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background: #1e63b5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+button:hover{
+    background: #144a8c;
+}
+.text{
+    font-size: 13px;
+    margin: 10px 0;
+    color: #555;
+
+}
+.divider{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid black;
+}
+.divider::before{
+    margin-right: 10px;
+}
+.divider::after{
+    margin-left: 10px;
+}
+.login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+.Facebook{
+    background: #144a8c;
+    color: white;
+    border: none;
+}
+.google{
+    background: #fff;
+}

@@ -1,0 +1,18 @@
+.container{
+    display: flex;
+}
+.box{
+    height: 500px;
+    width: 500px;
+    background-color: orangered;
+    margin: 20px;
+}
+.Linear{
+    background: repeating-linear-gradient(45deg,red 20px,green 5px,blue 10px,orange 40px);
+}
+.radial{
+    background: repeating-radial-gradient(circle ,green 20px,purple 5px,orange 10px,red 50px);
+}
+.conic{
+    background: repeating-conic-gradient(from 45deg, red 20deg,green 50deg,blue 10deg,orange 30deg);
+}

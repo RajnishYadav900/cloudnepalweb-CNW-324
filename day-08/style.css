@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    height: 600px;
+    width: 600px;
+    background-image: url(https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+    color: white;
+}
+.hero{
+    height: 50%;
+    width: 50%;
+    background-color: yellow;
+    overflow: scroll;
+    border: 3px solid black;
+    background: transparent;
+    backdrop-filter: blur(5px);  /*for blur text */
+}

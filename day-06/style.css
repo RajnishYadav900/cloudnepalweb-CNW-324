@@ -1,0 +1,32 @@
+/* CSS Selector */
+
+/* universal selector(*) */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* class selector(.) */
+/* id selector (#) */
+/* tag selector (tag,html-element)*/
+/* descendent selector (parent to child) */
+/* grouping selector (,) */
+
+div{
+    height: 100vh;
+    background-color: red;
+}
+h1{
+    color: white;
+}
+#header{
+    color: white;
+}
+.text{
+    font-size: 25px;
+    color: green;
+}
+
+.parent, .child{
+    background-color: orange;
+}
